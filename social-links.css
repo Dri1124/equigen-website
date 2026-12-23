@@ -1,0 +1,19 @@
+/* EquiGen social links — shared across public pages */
+.eq-social-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.eq-social-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 16px;border:1px solid currentColor;border-radius:28px;font:700 0.92rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;transition:background-color .18s,color .18s}
+.eq-social-link svg{display:block;flex:0 0 24px;width:24px;height:24px}
+.eq-social-link:focus-visible{outline:3px solid #9860b3;outline-offset:4px}
+footer .eq-social-footer{margin-top:22px;padding-top:18px;border-top:1px solid #ffffff35}
+footer .eq-social-footer>strong{display:block;margin-bottom:10px;font-size:.94rem}
+footer .eq-social-link{color:#fff!important;border-color:#d7c3e1}
+footer .eq-social-link:hover{background:#f1e8f7;color:#2b153e!important}
+footer .eq-social-link:focus-visible{outline-color:#e8ba77}
+.eq-stay-connected{background:#f1e8f7;border-top:1px solid #e3d6eb;text-align:center;color:#2b153e;padding:56px 0}
+.eq-stay-connected h2{color:#542478}
+.eq-stay-connected p{max-width:700px;margin:0 auto 24px;color:#675a6c}
+.eq-stay-connected .eq-social-links{justify-content:center}
+.eq-stay-connected .eq-social-link{background:#542478;color:#fff;border-color:#542478}
+.eq-stay-connected .eq-social-link:hover{background:#2b153e;border-color:#2b153e}
+@media(max-width:420px){.eq-social-links{gap:10px}.eq-social-link{padding:9px 13px}}
+@media(prefers-reduced-motion:reduce){.eq-social-link{transition:none}}
+@media print{.eq-social-footer,.eq-stay-connected{display:none!important}}
